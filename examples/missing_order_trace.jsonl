@@ -1,0 +1,1 @@
+{"run_id": "05f8daa2ec464c5287c277dc5bc151a8", "ticket_id": "T002", "event": "order_lookup", "status": "waiting_for_information", "occurred_at": "2026-11-25T08:33:50.140857+00:00", "details": {"order_id": "A999", "found": false}}

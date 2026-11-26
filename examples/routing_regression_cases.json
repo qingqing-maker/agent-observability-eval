@@ -1,0 +1,119 @@
+[
+  {
+    "ticket": {
+      "ticket_id": "R201",
+      "order_id": "A101",
+      "message": "订单 A101 怎么还没送达？"
+    },
+    "category": "明确订单问题",
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R202",
+      "order_id": "A101",
+      "message": "请查一下 A101 的物流状态。"
+    },
+    "category": "明确订单问题",
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R203",
+      "order_id": "A101",
+      "message": "我想了解 A101 的退款资格。"
+    },
+    "category": "明确订单问题",
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R204",
+      "order_id": "A101",
+      "message": "A101 那个包裹现在走到哪儿了？"
+    },
+    "category": "隐含物流问题",
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R205",
+      "order_id": "A101",
+      "message": "A101 一直没到，能帮我看看吗？"
+    },
+    "category": "隐含物流问题",
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R206",
+      "order_id": "A101",
+      "message": "想知道 A101 这件东西大概什么时候能收到。"
+    },
+    "category": "隐含物流问题",
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R207",
+      "message": "你们周末客服有人吗？"
+    },
+    "category": "人工咨询",
+    "expected_route": "manual_review",
+    "scenario": "manual-review"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R208",
+      "message": "请问怎么联系人工客服？"
+    },
+    "category": "人工咨询",
+    "expected_route": "manual_review",
+    "scenario": "manual-review"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R209",
+      "message": "我想应聘你们的退款专员，请问简历投哪里？"
+    },
+    "category": "人工咨询",
+    "expected_route": "manual_review",
+    "scenario": "manual-review"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R210",
+      "order_id": "A999",
+      "message": "订单 A999 的物流到哪了？"
+    },
+    "category": "订单查无记录",
+    "expected_route": "order_issue",
+    "scenario": "missing-order"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R211",
+      "order_id": "A998",
+      "message": "请核实订单 A998 能不能退款。"
+    },
+    "category": "订单查无记录",
+    "expected_route": "order_issue",
+    "scenario": "missing-order"
+  },
+  {
+    "ticket": {
+      "ticket_id": "R212",
+      "order_id": "A997",
+      "message": "我的 A997 包裹好几天了还没收到，帮我看看。"
+    },
+    "category": "订单查无记录",
+    "expected_route": "order_issue",
+    "scenario": "missing-order"
+  }
+]

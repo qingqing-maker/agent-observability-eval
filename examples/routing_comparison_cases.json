@@ -1,0 +1,28 @@
+[
+  {
+    "ticket": {
+      "ticket_id": "C01",
+      "order_id": "A101",
+      "message": "订单 A101 还没送到，可以退款吗？"
+    },
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  },
+  {
+    "ticket": {
+      "ticket_id": "C02",
+      "message": "你们客服几点上班？"
+    },
+    "expected_route": "manual_review",
+    "scenario": "manual-review"
+  },
+  {
+    "ticket": {
+      "ticket_id": "C03",
+      "order_id": "A101",
+      "message": "A101 那个包裹现在到哪儿了？"
+    },
+    "expected_route": "order_issue",
+    "scenario": "order-routing"
+  }
+]

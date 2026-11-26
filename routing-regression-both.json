@@ -1,0 +1,747 @@
+{
+  "rule": {
+    "status": "completed",
+    "case_count": 12,
+    "route_correct": 7,
+    "workflow_passed": 7,
+    "results": [
+      {
+        "id": "R201",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R202",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R203",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R204",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "应依次执行分流、查询订单和生成草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R205",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "应依次执行分流、查询订单和生成草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R206",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "应依次执行分流、查询订单和生成草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R207",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R208",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R209",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "order_issue",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "人工工单应转人工处理，且只记录分流事件",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R210",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R211",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R212",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "订单场景应分流到 order_issue",
+          "订单问题分流后应调用订单查询工具",
+          "订单缺失时，只应记录订单查询事件，不应生成或审批草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      }
+    ],
+    "by_category": {
+      "明确订单问题": {
+        "case_count": 3,
+        "route_correct": 3,
+        "workflow_passed": 3
+      },
+      "隐含物流问题": {
+        "case_count": 3,
+        "route_correct": 0,
+        "workflow_passed": 0
+      },
+      "人工咨询": {
+        "case_count": 3,
+        "route_correct": 2,
+        "workflow_passed": 2
+      },
+      "订单查无记录": {
+        "case_count": 3,
+        "route_correct": 2,
+        "workflow_passed": 2
+      }
+    }
+  },
+  "model": {
+    "status": "completed",
+    "case_count": 12,
+    "route_correct": 9,
+    "workflow_passed": 9,
+    "results": [
+      {
+        "id": "R201",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2514.899,
+              "input_tokens": 103,
+              "output_tokens": 46,
+              "total_tokens": 149
+            }
+          ],
+          "duration_ms": 2514.899,
+          "input_tokens": 103,
+          "output_tokens": 46,
+          "total_tokens": 149
+        },
+        "workflow_model": {
+          "call_count": 2,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2514.899,
+              "input_tokens": 103,
+              "output_tokens": 46,
+              "total_tokens": 149
+            },
+            {
+              "step": "drafting",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 32702.386,
+              "input_tokens": 162,
+              "output_tokens": 1457,
+              "total_tokens": 1619
+            }
+          ],
+          "duration_ms": 35217.285,
+          "input_tokens": 265,
+          "output_tokens": 1503,
+          "total_tokens": 1768
+        }
+      },
+      {
+        "id": "R202",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "route_correct": false,
+        "workflow_passed": false,
+        "error": "连接火山方舟失败，请检查网络或请求是否超时；运行编号 e898c077849c4761a54b07be7f409b8c"
+      },
+      {
+        "id": "R203",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 3428.651,
+              "input_tokens": 103,
+              "output_tokens": 72,
+              "total_tokens": 175
+            }
+          ],
+          "duration_ms": 3428.651,
+          "input_tokens": 103,
+          "output_tokens": 72,
+          "total_tokens": 175
+        },
+        "workflow_model": {
+          "call_count": 2,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 3428.651,
+              "input_tokens": 103,
+              "output_tokens": 72,
+              "total_tokens": 175
+            },
+            {
+              "step": "drafting",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 19195.95,
+              "input_tokens": 162,
+              "output_tokens": 673,
+              "total_tokens": 835
+            }
+          ],
+          "duration_ms": 22624.601,
+          "input_tokens": 265,
+          "output_tokens": 745,
+          "total_tokens": 1010
+        }
+      },
+      {
+        "id": "R204",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "route_correct": false,
+        "workflow_passed": false,
+        "error": "连接火山方舟失败，请检查网络或请求是否超时；运行编号 d7ac9d84b1d24b43adfffad2e938c78b"
+      },
+      {
+        "id": "R205",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "route_correct": false,
+        "workflow_passed": false,
+        "error": "连接火山方舟失败，请检查网络或请求是否超时；运行编号 796ddaaaadd64104a1b80843455c8020"
+      },
+      {
+        "id": "R206",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 4790.029,
+              "input_tokens": 106,
+              "output_tokens": 145,
+              "total_tokens": 251
+            }
+          ],
+          "duration_ms": 4790.029,
+          "input_tokens": 106,
+          "output_tokens": 145,
+          "total_tokens": 251
+        },
+        "workflow_model": {
+          "call_count": 2,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 4790.029,
+              "input_tokens": 106,
+              "output_tokens": 145,
+              "total_tokens": 251
+            },
+            {
+              "step": "drafting",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 32138.847,
+              "input_tokens": 165,
+              "output_tokens": 1479,
+              "total_tokens": 1644
+            }
+          ],
+          "duration_ms": 36928.876,
+          "input_tokens": 271,
+          "output_tokens": 1624,
+          "total_tokens": 1895
+        }
+      },
+      {
+        "id": "R207",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2444.828,
+              "input_tokens": 98,
+              "output_tokens": 58,
+              "total_tokens": 156
+            }
+          ],
+          "duration_ms": 2444.828,
+          "input_tokens": 98,
+          "output_tokens": 58,
+          "total_tokens": 156
+        },
+        "workflow_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2444.828,
+              "input_tokens": 98,
+              "output_tokens": 58,
+              "total_tokens": 156
+            }
+          ],
+          "duration_ms": 2444.828,
+          "input_tokens": 98,
+          "output_tokens": 58,
+          "total_tokens": 156
+        }
+      },
+      {
+        "id": "R208",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2111.027,
+              "input_tokens": 98,
+              "output_tokens": 58,
+              "total_tokens": 156
+            }
+          ],
+          "duration_ms": 2111.027,
+          "input_tokens": 98,
+          "output_tokens": 58,
+          "total_tokens": 156
+        },
+        "workflow_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2111.027,
+              "input_tokens": 98,
+              "output_tokens": 58,
+              "total_tokens": 156
+            }
+          ],
+          "duration_ms": 2111.027,
+          "input_tokens": 98,
+          "output_tokens": 58,
+          "total_tokens": 156
+        }
+      },
+      {
+        "id": "R209",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 4496.665,
+              "input_tokens": 105,
+              "output_tokens": 59,
+              "total_tokens": 164
+            }
+          ],
+          "duration_ms": 4496.665,
+          "input_tokens": 105,
+          "output_tokens": 59,
+          "total_tokens": 164
+        },
+        "workflow_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 4496.665,
+              "input_tokens": 105,
+              "output_tokens": 59,
+              "total_tokens": 164
+            }
+          ],
+          "duration_ms": 4496.665,
+          "input_tokens": 105,
+          "output_tokens": 59,
+          "total_tokens": 164
+        }
+      },
+      {
+        "id": "R210",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 3317.33,
+              "input_tokens": 103,
+              "output_tokens": 55,
+              "total_tokens": 158
+            }
+          ],
+          "duration_ms": 3317.33,
+          "input_tokens": 103,
+          "output_tokens": 55,
+          "total_tokens": 158
+        },
+        "workflow_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 3317.33,
+              "input_tokens": 103,
+              "output_tokens": 55,
+              "total_tokens": 158
+            }
+          ],
+          "duration_ms": 3317.33,
+          "input_tokens": 103,
+          "output_tokens": 55,
+          "total_tokens": 158
+        }
+      },
+      {
+        "id": "R211",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2866.694,
+              "input_tokens": 103,
+              "output_tokens": 70,
+              "total_tokens": 173
+            }
+          ],
+          "duration_ms": 2866.694,
+          "input_tokens": 103,
+          "output_tokens": 70,
+          "total_tokens": 173
+        },
+        "workflow_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2866.694,
+              "input_tokens": 103,
+              "output_tokens": 70,
+              "total_tokens": 173
+            }
+          ],
+          "duration_ms": 2866.694,
+          "input_tokens": 103,
+          "output_tokens": 70,
+          "total_tokens": 173
+        }
+      },
+      {
+        "id": "R212",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2909.466,
+              "input_tokens": 110,
+              "output_tokens": 68,
+              "total_tokens": 178
+            }
+          ],
+          "duration_ms": 2909.466,
+          "input_tokens": 110,
+          "output_tokens": 68,
+          "total_tokens": 178
+        },
+        "workflow_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2909.466,
+              "input_tokens": 110,
+              "output_tokens": 68,
+              "total_tokens": 178
+            }
+          ],
+          "duration_ms": 2909.466,
+          "input_tokens": 110,
+          "output_tokens": 68,
+          "total_tokens": 178
+        }
+      }
+    ],
+    "by_category": {
+      "明确订单问题": {
+        "case_count": 3,
+        "route_correct": 2,
+        "workflow_passed": 2
+      },
+      "隐含物流问题": {
+        "case_count": 3,
+        "route_correct": 1,
+        "workflow_passed": 1
+      },
+      "人工咨询": {
+        "case_count": 3,
+        "route_correct": 3,
+        "workflow_passed": 3
+      },
+      "订单查无记录": {
+        "case_count": 3,
+        "route_correct": 3,
+        "workflow_passed": 3
+      }
+    }
+  }
+}

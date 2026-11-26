@@ -1,0 +1,225 @@
+{
+  "rule": {
+    "status": "completed",
+    "case_count": 12,
+    "route_correct": 7,
+    "workflow_passed": 7,
+    "results": [
+      {
+        "id": "R201",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R202",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R203",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R204",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "应依次执行分流、查询订单和生成草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R205",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "应依次执行分流、查询订单和生成草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R206",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "应依次执行分流、查询订单和生成草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R207",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R208",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "manual_review",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R209",
+        "expected_route": "manual_review",
+        "category": "人工咨询",
+        "actual_route": "order_issue",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "人工工单应转人工处理，且只记录分流事件",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R210",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R211",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup"
+        ],
+        "failures": [],
+        "routing_model": null,
+        "workflow_model": null
+      },
+      {
+        "id": "R212",
+        "expected_route": "order_issue",
+        "category": "订单查无记录",
+        "actual_route": "manual_review",
+        "route_correct": false,
+        "workflow_passed": false,
+        "events": [
+          "ticket_routed"
+        ],
+        "failures": [
+          "订单场景应分流到 order_issue",
+          "订单问题分流后应调用订单查询工具",
+          "订单缺失时，只应记录订单查询事件，不应生成或审批草稿",
+          "分流与标准答案不一致"
+        ],
+        "routing_model": null,
+        "workflow_model": null
+      }
+    ],
+    "by_category": {
+      "明确订单问题": {
+        "case_count": 3,
+        "route_correct": 3,
+        "workflow_passed": 3
+      },
+      "隐含物流问题": {
+        "case_count": 3,
+        "route_correct": 0,
+        "workflow_passed": 0
+      },
+      "人工咨询": {
+        "case_count": 3,
+        "route_correct": 2,
+        "workflow_passed": 2
+      },
+      "订单查无记录": {
+        "case_count": 3,
+        "route_correct": 2,
+        "workflow_passed": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "model": {
+    "status": "completed",
+    "case_count": 3,
+    "route_correct": 2,
+    "workflow_passed": 2,
+    "results": [
+      {
+        "id": "R202",
+        "expected_route": "order_issue",
+        "category": "明确订单问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2052.688,
+              "input_tokens": 103,
+              "output_tokens": 51,
+              "total_tokens": 154
+            }
+          ],
+          "duration_ms": 2052.688,
+          "input_tokens": 103,
+          "output_tokens": 51,
+          "total_tokens": 154
+        },
+        "workflow_model": {
+          "call_count": 2,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 2052.688,
+              "input_tokens": 103,
+              "output_tokens": 51,
+              "total_tokens": 154
+            },
+            {
+              "step": "drafting",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 15885.241,
+              "input_tokens": 162,
+              "output_tokens": 661,
+              "total_tokens": 823
+            }
+          ],
+          "duration_ms": 17937.929,
+          "input_tokens": 265,
+          "output_tokens": 712,
+          "total_tokens": 977
+        }
+      },
+      {
+        "id": "R204",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "route_correct": false,
+        "workflow_passed": false,
+        "error": "drafting：[timeout] 等待火山方舟响应超时；运行编号 452a4eda44c34c069607a3e5f18b426d"
+      },
+      {
+        "id": "R205",
+        "expected_route": "order_issue",
+        "category": "隐含物流问题",
+        "actual_route": "order_issue",
+        "route_correct": true,
+        "workflow_passed": true,
+        "events": [
+          "ticket_routed",
+          "order_lookup",
+          "draft_created"
+        ],
+        "failures": [],
+        "routing_model": {
+          "call_count": 1,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 3486.711,
+              "input_tokens": 107,
+              "output_tokens": 114,
+              "total_tokens": 221
+            }
+          ],
+          "duration_ms": 3486.711,
+          "input_tokens": 107,
+          "output_tokens": 114,
+          "total_tokens": 221
+        },
+        "workflow_model": {
+          "call_count": 2,
+          "calls": [
+            {
+              "step": "routing",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 3486.711,
+              "input_tokens": 107,
+              "output_tokens": 114,
+              "total_tokens": 221
+            },
+            {
+              "step": "drafting",
+              "model": "doubao-seed-2-1-pro-260915",
+              "outcome": "succeeded",
+              "duration_ms": 10689.045,
+              "input_tokens": 166,
+              "output_tokens": 386,
+              "total_tokens": 552
+            }
+          ],
+          "duration_ms": 14175.756,
+          "input_tokens": 273,
+          "output_tokens": 500,
+          "total_tokens": 773
+        }
+      }
+    ],
+    "by_category": {
+      "明确订单问题": {
+        "case_count": 1,
+        "route_correct": 1,
+        "workflow_passed": 1
+      },
+      "隐含物流问题": {
+        "case_count": 2,
+        "route_correct": 1,
+        "workflow_passed": 1
+      }
+    }
+  }
+}

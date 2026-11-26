@@ -1,0 +1,8 @@
+__pycache__/
+*.sqlite3
+*.sqlite3-*
+.env
+.env.*
+*.dpapi
+routing-r204-after-retry.json
+routing-r204-user-retest.json

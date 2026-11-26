@@ -1,0 +1,1 @@
+{"run_id": "8553fcc69b1742db8dafabac090b81c3", "ticket_id": "T003", "event": "ticket_routed", "status": "waiting_for_manual_review", "occurred_at": "2026-11-25T08:48:33.494698+00:00", "details": {"route": "manual_review", "route_source": "rule"}}
